@@ -12,15 +12,6 @@ vulnerable, so the worklist should include multiple entries.
 - pyyaml==5.1
 - urllib3==1.23
 
-## How to use with PyCVE
-
-Provide this repo path as the clone target:
-
-- /home/ed/myprojs/PyCVE/fixtures/multi-vuln-repo
-
-Or use a file URL:
-
-- file:///home/ed/myprojs/PyCVE/fixtures/multi-vuln-repo
 
 ## Expected behavior
 
